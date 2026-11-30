@@ -4,13 +4,66 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>My Closet</title>
 
     <link rel="stylesheet" href="css/style.css">
 
     <style>
-        /* Closet features */
+        /* TOP NAVIGATION */
+        .closet-nav button {
+            position: absolute;
+            top: 79px;
+            height: 38px;
+            background-color: #c98bca;
+            border: 2px solid #b779b8;
+            border-radius: 8px;
+            font-family: Georgia, serif;
+            font-size: 18px;
+            color: #000;
+            cursor: pointer;
+            z-index: 20;
+        }
+
+        .nav-shirts { left: 167px; width: 94px; }
+        .nav-pants { left: 343px; width: 94px; }
+        .nav-skirts { left: 559px; width: 110px; }
+        .nav-dresses { left: 801px; width: 94px; }
+        .nav-shoes { left: 1024px; width: 109px; }
+
+        .closet-nav button:hover {
+            background-color: #e5b9e5;
+        }
+
+        .closet-nav button.active {
+            background-color: #a967aa;
+            color: white;
+        }
+
+        /* HOME BUTTON */
+        .lauren-williams .text-wrapper-6 {
+            position: absolute;
+            top: 16px;
+            left: 13px;
+            width: 136px;
+            height: 63px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: #c98bca;
+            border: 2px solid #b779b8;
+            border-radius: 10px;
+            font-family: Georgia, serif;
+            font-size: 18px;
+            color: #000;
+            text-decoration: none;
+            z-index: 20;
+        }
+
+        .lauren-williams .text-wrapper-6:hover {
+            background-color: #e5b9e5;
+        }
+
+        /* CLOSET FEATURES */
         .closet-features {
             max-width: 1100px;
             margin: 30px auto;
@@ -93,13 +146,13 @@
 
 <body>
 
-<!-- ORIGINAL FIGMA CLOSET DESIGN -->
+<!-- ORIGINAL CLOSET DESIGN -->
 <div class="lauren-williams">
 
-    <img class="rectangle" src="img/rectangle-1.png">
+    <img class="rectangle" src="img/rectangle-1.png" alt="">
 
     <div class="rectangle-wrapper">
-        <img class="img" src="img/rectangle-38.svg">
+        <img class="img" src="img/rectangle-38.svg" alt="">
     </div>
 
     <div class="div"></div>
@@ -109,11 +162,9 @@
     <div class="rectangle-5"></div>
     <div class="rectangle-6"></div>
 
-    <img class="line" src="img/line-1.svg">
-
+    <img class="line" src="img/line-1.svg" alt="">
     <div class="rectangle-7"></div>
-
-    <img class="polygon" src="img/polygon-1.svg">
+    <img class="polygon" src="img/polygon-1.svg" alt="">
 
     <div class="rectangle-8"></div>
     <div class="rectangle-9"></div>
@@ -125,71 +176,57 @@
     <div class="rectangle-15"></div>
     <div class="rectangle-16"></div>
     <div class="rectangle-17"></div>
-    <div class="rectangle-18"></div>
 
     <div class="ellipse"></div>
 
-    <img class="images" src="img/images-1.png">
+    <img class="images" src="img/images-1.png" alt="">
 
-    <!-- CLOSET BANNER IMAGE -->
     <img class="california-closets"
          src="img/closet-banner.png"
          alt="Organized closet">
 
-    <div class="rectangle-19"></div>
-    <div class="rectangle-20"></div>
-    <div class="rectangle-21"></div>
-    <div class="rectangle-22"></div>
-    <div class="rectangle-23"></div>
+    <!-- REAL NAVIGATION BUTTONS -->
+    <nav class="closet-nav">
+        <button type="button" class="nav-shirts" data-category="Shirts">Shirts</button>
+        <button type="button" class="nav-pants" data-category="Pants">Pants</button>
+        <button type="button" class="nav-skirts" data-category="Pants/Skirts">Pants/Skirts</button>
+        <button type="button" class="nav-dresses" data-category="Dresses">Dresses</button>
+        <button type="button" class="nav-shoes" data-category="Shoes">Shoes</button>
+    </nav>
 
-    <div class="text-wrapper">Shirts</div>
-    <div class="text-wrapper-2">Pants</div>
-    <div class="text-wrapper-3">Pants/Skirts</div>
-    <div class="text-wrapper-4">Dresses</div>
-    <div class="text-wrapper-5">Shoes</div>
-
-    <img class="images-2" src="img/images-2.png">
+    <img class="images-2" src="img/images-2.png" alt="Profile">
 
     <a href="index.html" class="text-wrapper-6">HOME</a>
 
 </div>
 
-<!-- NEW CLOSET FEATURES -->
+<!-- CLOSET FEATURES -->
 <section class="closet-features">
 
     <h1>My Closet</h1>
 
     <h2>Add Your Clothes</h2>
 
-    <button id="addClothesButton">
-        + Add Clothes
-    </button>
+    <button id="addClothesButton">+ Add Clothes</button>
 
     <div id="addClothesForm">
 
         <h3>Add a Clothing Item</h3>
 
         <label for="clothingName">Clothing Name</label>
-        <input
-            type="text"
-            id="clothingName"
-            placeholder="Example: Blue sweater"
-        >
+        <input type="text" id="clothingName" placeholder="Example: Blue sweater">
 
         <label for="clothingCategory">Category</label>
         <select id="clothingCategory">
             <option value="Shirts">Shirts</option>
+            <option value="Pants">Pants</option>
             <option value="Pants/Skirts">Pants/Skirts</option>
             <option value="Dresses">Dresses</option>
             <option value="Shoes">Shoes</option>
         </select>
 
         <label for="clothingImage">Upload a Picture</label>
-        <input
-            type="file"
-            id="clothingImage"
-            accept="image/*"
-        >
+        <input type="file" id="clothingImage" accept="image/*">
 
         <button id="saveClothing">Save Clothing</button>
         <button id="cancelAdd">Cancel</button>
@@ -201,15 +238,9 @@
     <h2>Suggest Something to Wear</h2>
 
     <div id="suggestionBox">
+        <p>Find something in your closet that you haven't worn in a while!</p>
 
-        <p>
-            Find something in your closet that you
-            haven't worn in a while!
-        </p>
-
-        <button id="suggestClothes">
-            Suggest Clothes
-        </button>
+        <button id="suggestClothes">Suggest Clothes</button>
 
         <div id="suggestionResult">
             Your suggestion will appear here.
@@ -218,18 +249,48 @@
         <button id="markWorn" style="display:none;">
             Mark as Worn
         </button>
-
     </div>
 
     <hr>
 
     <h2>My Clothing Items</h2>
 
+    <button id="showAllClothes">Show All Clothes</button>
+
     <div id="clothingItems"></div>
 
 </section>
 
 <script src="closet.js"></script>
+
+<script>
+    // Filter clothes when a navigation button is clicked
+    document.querySelectorAll(".closet-nav button").forEach(button => {
+        button.addEventListener("click", function () {
+            const category = this.dataset.category;
+
+            document.querySelectorAll(".closet-nav button").forEach(btn => {
+                btn.classList.remove("active");
+            });
+
+            this.classList.add("active");
+
+            if (typeof displayClothes === "function") {
+                displayClothes(category);
+            }
+        });
+    });
+
+    document.getElementById("showAllClothes").addEventListener("click", function () {
+        document.querySelectorAll(".closet-nav button").forEach(btn => {
+            btn.classList.remove("active");
+        });
+
+        if (typeof displayClothes === "function") {
+            displayClothes();
+        }
+    });
+</script>
 
 </body>
 </html>
