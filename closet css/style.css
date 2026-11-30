@@ -498,6 +498,27 @@ body {
     text-decoration: none;
     z-index: 20;
 }
+    /* CLICKABLE PROFILE BUTTON */
+.lauren-williams .profile-button {
+    position: absolute;
+    top: 10px;
+    left: 1282px;
+    width: 101px;
+    height: 101px;
+    display: block;
+    border-radius: 50%;
+    z-index: 100;
+    cursor: pointer;
+}
+
+.lauren-williams .profile-button .images-2 {
+    position: static;
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    border-radius: 50%;
+}
 
 .lauren-williams .text-wrapper-6:hover {
     background-color: #e5b9e5;
