@@ -996,3 +996,9 @@
   letter-spacing: 0;
   line-height: normal;
 }
+.leopard-pic {
+  width: 1500px;
+  height: 1500px;
+  object-fit: cover;
+  border-radius: 8px;/*
+}
