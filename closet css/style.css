@@ -1,403 +1,3 @@
-.lauren-williams {
-  position: relative;
-  width: 1440px;
-  height: 1024px;
-  background-color: #ffffff;
-  overflow: hidden;
-}
-
-.lauren-williams .rectangle {
-  position: absolute;
-  top: 446px;
-  left: 0;
-  width: 1440px;
-  height: 578px;
-  transform: rotate(0.02deg);
-  object-fit: cover;
-}
-
-.lauren-williams .rectangle-wrapper {
-  position: absolute;
-  top: 446px;
-  left: -35px;
-  width: 1475px;
-  height: 692px;
-  display: flex;
-}
-
-.lauren-williams .img {
-  flex: 1;
-  width: 1440.43px;
-  transform: rotate(0.02deg);
-}
-
-.lauren-williams .div {
-  position: absolute;
-  top: 95px;
-  left: 92px;
-  width: 1262px;
-  height: 385px;
-  background-color: #ffecf7;
-  border-radius: 10px;
-}
-
-.lauren-williams .rectangle-2 {
-  position: absolute;
-  top: 512px;
-  left: 65px;
-  width: 84px;
-  height: 34px;
-  background-color: #ffffff;
-}
-
-.lauren-williams .rectangle-3 {
-  position: absolute;
-  top: 512px;
-  left: 178px;
-  width: 81px;
-  height: 34px;
-  background-color: #ffffff;
-}
-
-.lauren-williams .rectangle-4 {
-  position: absolute;
-  top: 512px;
-  left: 288px;
-  width: 81px;
-  height: 34px;
-  background-color: #ffffff;
-}
-
-.lauren-williams .rectangle-5 {
-  position: absolute;
-  top: 529px;
-  left: 1182px;
-  width: 81px;
-  height: 34px;
-  background-color: #ffffff;
-}
-
-.lauren-williams .rectangle-6 {
-  position: absolute;
-  top: 529px;
-  left: 1292px;
-  width: 81px;
-  height: 34px;
-  background-color: #ffffff;
-}
-
-.lauren-williams .line {
-  position: absolute;
-  top: 65px;
-  left: 1410px;
-  width: 9px;
-  height: 927px;
-  transform: rotate(0.02deg);
-}
-
-.lauren-williams .rectangle-7 {
-  position: absolute;
-  top: 151px;
-  left: 1191px;
-  width: 116px;
-  height: 21px;
-  background-color: #ffffff;
-}
-
-.lauren-williams .polygon {
-  position: absolute;
-  top: 167px;
-  left: 1283px;
-  width: 16px;
-  height: 15px;
-  transform: rotate(0.02deg);
-}
-
-.lauren-williams .rectangle-8 {
-  position: absolute;
-  top: 607px;
-  left: 121px;
-  width: 186px;
-  height: 203px;
-  background-color: #ffffff;
-}
-
-.lauren-williams .rectangle-9 {
-  position: absolute;
-  top: 876px;
-  left: 121px;
-  width: 186px;
-  height: 203px;
-  background-color: #ffffff;
-}
-
-.lauren-williams .rectangle-10 {
-  position: absolute;
-  top: 607px;
-  left: 373px;
-  width: 186px;
-  height: 203px;
-  background-color: #ffffff;
-}
-
-.lauren-williams .rectangle-11 {
-  position: absolute;
-  top: 876px;
-  left: 373px;
-  width: 186px;
-  height: 203px;
-  background-color: #ffffff;
-}
-
-.lauren-williams .rectangle-12 {
-  position: absolute;
-  top: 607px;
-  left: 627px;
-  width: 186px;
-  height: 203px;
-  background-color: #ffffff;
-}
-
-.lauren-williams .rectangle-13 {
-  position: absolute;
-  top: 876px;
-  left: 627px;
-  width: 186px;
-  height: 203px;
-  background-color: #ffffff;
-}
-
-.lauren-williams .rectangle-14 {
-  position: absolute;
-  top: 607px;
-  left: 879px;
-  width: 186px;
-  height: 203px;
-  background-color: #ffffff;
-}
-
-.lauren-williams .rectangle-15 {
-  position: absolute;
-  top: 876px;
-  left: 879px;
-  width: 186px;
-  height: 203px;
-  background-color: #ffffff;
-}
-
-.lauren-williams .rectangle-16 {
-  position: absolute;
-  top: 607px;
-  left: 1133px;
-  width: 186px;
-  height: 203px;
-  background-color: #ffffff;
-}
-
-.lauren-williams .rectangle-17 {
-  position: absolute;
-  top: 876px;
-  left: 1133px;
-  width: 186px;
-  height: 203px;
-  background-color: #ffffff;
-}
-
-.lauren-williams .rectangle-18 {
-  position: absolute;
-  top: 16px;
-  left: 13px;
-  width: 136px;
-  height: 63px;
-  background-color: #c98bca;
-  border-radius: 10px;
-}
-
-.lauren-williams .ellipse {
-  position: absolute;
-  top: 16px;
-  left: 1282px;
-  width: 100px;
-  height: 95px;
-  background-color: #d9d9d9;
-  border-radius: 50px / 47.5px;
-}
-
-.lauren-williams .images {
-  top: 111px;
-  left: 1222px;
-  width: 188px;
-  height: 188px;
-  position: absolute;
-  transform: rotate(0.02deg);
-  aspect-ratio: 1;
-}
-
-.lauren-williams .california-closets {
-  position: absolute;
-  top: 95px;
-  left: 86px;
-  width: 1268px;
-  height: 386px;
-  transform: rotate(0.02deg);
-  object-fit: cover;
-}
-
-.lauren-williams .rectangle-19 {
-  position: absolute;
-  top: 79px;
-  left: 343px;
-  width: 94px;
-  height: 32px;
-  background-color: #c98bca;
-}
-
-.lauren-williams .rectangle-20 {
-  position: absolute;
-  top: 79px;
-  left: 559px;
-  width: 94px;
-  height: 32px;
-  background-color: #c98bca;
-}
-
-.lauren-williams .rectangle-21 {
-  position: absolute;
-  top: 79px;
-  left: 801px;
-  width: 94px;
-  height: 32px;
-  background-color: #c98bca;
-}
-
-.lauren-williams .rectangle-22 {
-  position: absolute;
-  top: 79px;
-  left: 1024px;
-  width: 109px;
-  height: 32px;
-  background-color: #c98bca;
-}
-
-.lauren-williams .rectangle-23 {
-  position: absolute;
-  top: 79px;
-  left: 167px;
-  width: 94px;
-  height: 32px;
-  background-color: #c98bca;
-}
-
-.lauren-williams .text-wrapper {
-  position: absolute;
-  top: 79px;
-  left: 189px;
-  width: 49px;
-  font-family: "Homenaje-Regular", Helvetica;
-  font-weight: 400;
-  color: #000000;
-  font-size: 25px;
-  text-align: center;
-  letter-spacing: 0;
-  line-height: normal;
-}
-
-.lauren-williams .text-wrapper-2 {
-  top: 84px;
-  left: 365px;
-  width: 49px;
-  position: absolute;
-  font-family: "Homenaje-Regular", Helvetica;
-  font-weight: 400;
-  color: #000000;
-  font-size: 25px;
-  text-align: center;
-  letter-spacing: 0;
-  line-height: normal;
-}
-
-.lauren-williams .text-wrapper-3 {
-  position: absolute;
-  top: 79px;
-  left: 554px;
-  width: 104px;
-  font-family: "Homenaje-Regular", Helvetica;
-  font-weight: 400;
-  color: #000000;
-  font-size: 20px;
-  text-align: center;
-  letter-spacing: 0;
-  line-height: normal;
-}
-
-.lauren-williams .text-wrapper-4 {
-  top: 82px;
-  left: 823px;
-  width: 49px;
-  position: absolute;
-  font-family: "Homenaje-Regular", Helvetica;
-  font-weight: 400;
-  color: #000000;
-  font-size: 25px;
-  text-align: center;
-  letter-spacing: 0;
-  line-height: normal;
-}
-
-.lauren-williams .text-wrapper-5 {
-  top: 82px;
-  left: 1054px;
-  width: 49px;
-  position: absolute;
-  font-family: "Homenaje-Regular", Helvetica;
-  font-weight: 400;
-  color: #000000;
-  font-size: 25px;
-  text-align: center;
-  letter-spacing: 0;
-  line-height: normal;
-}
-
-.lauren-williams .images-2 {
-  top: 10px;
-  left: 1282px;
-  width: 101px;
-  height: 101px;
-  object-fit: cover;
-  position: absolute;
-  transform: rotate(0.02deg);
-  aspect-ratio: 1;
-}
-
-.lauren-williams .text-wrapper-6 {
-  position: absolute;
-  top: 29px;
-  left: 25px;
-  width: 112px;
-  font-family: "Homenaje-Regular", Helvetica;
-  font-weight: 400;
-  color: #000000;
-  font-size: 32px;
-  text-align: center;
-  letter-spacing: 0;
-  line-height: normal;
-  white-space: nowrap;
-}
-
-.lauren-williams .text-wrapper-7 {
-  top: 1px;
-  left: 1538px;
-  width: 1440px;
-  transform: rotate(0.02deg);
-  position: absolute;
-  font-family: "Homenaje-Regular", Helvetica;
-  font-weight: 400;
-  color: #000000;
-  font-size: 25px;
-  text-align: center;
-  letter-spacing: 0;
-  line-height: normal;
-}
 
 * {
     box-sizing: border-box;
@@ -406,292 +6,358 @@
 body {
     margin: 0;
     font-family: Arial, sans-serif;
-    background-color: #e5cbe6;
+    background-color: #ffffff;
 }
 
-nav {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 12px 25px;
+.lauren-williams {
+    position: relative;
+    width: 100%;
+    max-width: 1440px;
+    height: 1024px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    overflow: hidden;
 }
 
-.generator-link {
-    text-decoration: none;
-    color: #333;
-    background-color: #bd8dc5;
-    padding: 10px 20px;
-    border-radius: 5px;
-    font-weight: bold;
-}
-
-.profile img {
-    width: 40px;
-    height: 40px;
-    border-radius: 50%;
+.lauren-williams .rectangle {
+    position: absolute;
+    top: 443px;
+    left: 0;
+    width: 100%;
+    height: 581px;
     object-fit: cover;
 }
 
-/* ==================================
-   CLOSET FUNCTIONALITY
-================================== */
-
-/* Keep the original Figma layout */
-.lauren-williams {
-    min-height: 1250px;
-    height: auto;
-    overflow: visible;
-}
-
-/* Keep the original background behind the clothing */
-.lauren-williams .rectangle {
-    z-index: 0;
-}
-
 .lauren-williams .rectangle-wrapper {
-    z-index: 0;
-}
-
-.lauren-williams .closet-slot {
-    z-index: 2;
-    overflow: hidden;
-    box-sizing: border-box;
-    border: 1px solid #eadde3;
-    border-radius: 5px;
-    background: #ffffff;
-}
-
-/* Uploaded clothing pictures */
-.clothing-photo {
-    display: block;
-    width: 100%;
-    height: 145px;
-    object-fit: contain;
-    background: #ffffff;
-}
-
-/* Clothing name and last-worn date */
-.clothing-name {
-    font-family: Arial, sans-serif;
-    font-size: 12px;
-    font-weight: bold;
-    text-align: center;
-    margin: 3px 2px;
-    color: #333333;
-}
-
-.clothing-date {
-    display: block;
-    text-align: center;
-    font-size: 9px;
-    color: #777777;
-}
-
-/* Remove clothing button */
-.remove-clothing {
     position: absolute;
-    top: 3px;
-    right: 3px;
-    border: none;
-    border-radius: 50%;
-    background: #e8c6d5;
-    cursor: pointer;
-    font-size: 15px;
-    width: 22px;
-    height: 22px;
+    top: 445px;
+    left: -35px;
+    width: 1475px;
+    height: 692px;
+    display: flex;
 }
 
-/* Add Clothes button */
-.add-clothes-button {
+.lauren-williams .img {
+    flex: 1;
+    width: 1440px;
+}
+
+.lauren-williams .div {
     position: absolute;
-    top: 550px;
+    top: 95px;
+    left: 6.4%;
+    width: 87.6%;
+    height: 385px;
+    background-color: #ffecf7;
+    border-radius: 10px;
+}
+
+.lauren-williams .rectangle-2,
+.lauren-williams .rectangle-3,
+.lauren-williams .rectangle-4,
+.lauren-williams .rectangle-5,
+.lauren-williams .rectangle-6 {
+    position: absolute;
+    background-color: #ffffff;
+    height: 34px;
+}
+
+.lauren-williams .rectangle-2 {
+    top: 512px;
     left: 65px;
-    z-index: 5;
-    background: #c98bca;
-    color: #000000;
-    border: none;
-    border-radius: 7px;
-    padding: 10px 18px;
-    font-size: 15px;
-    cursor: pointer;
+    width: 84px;
 }
 
-/* Suggestion box */
-.suggestion-trigger {
+.lauren-williams .rectangle-3 {
+    top: 512px;
+    left: 178px;
+    width: 81px;
+}
+
+.lauren-williams .rectangle-4 {
+    top: 512px;
+    left: 288px;
+    width: 81px;
+}
+
+.lauren-williams .rectangle-5 {
+    top: 529px;
+    left: 1182px;
+    width: 81px;
+}
+
+.lauren-williams .rectangle-6 {
+    top: 529px;
+    left: 1292px;
+    width: 81px;
+}
+
+.lauren-williams .line {
+    position: absolute;
+    top: 65px;
+    left: 1410px;
+    width: 9px;
+    height: 927px;
+}
+
+.lauren-williams .rectangle-7 {
     position: absolute;
     top: 151px;
     left: 1191px;
     width: 116px;
     height: 21px;
-    z-index: 5;
-    border: none;
-    background: #ffffff;
-    font-size: 11px;
-    cursor: pointer;
-    padding: 0;
+    background-color: #ffffff;
 }
 
-.polygon-button {
+.lauren-williams .polygon {
     position: absolute;
     top: 167px;
-    left: 1289px;
-    width: 18px;
-    height: 18px;
-    z-index: 6;
-    border: none;
-    padding: 0;
-    background: transparent;
-    cursor: pointer;
-}
-
-.polygon-button .polygon {
-    position: static;
-    display: block;
+    left: 1283px;
     width: 16px;
     height: 15px;
 }
 
-.suggestion-panel {
+.lauren-williams .rectangle-8,
+.lauren-williams .rectangle-9,
+.lauren-williams .rectangle-10,
+.lauren-williams .rectangle-11,
+.lauren-williams .rectangle-12,
+.lauren-williams .rectangle-13,
+.lauren-williams .rectangle-14,
+.lauren-williams .rectangle-15,
+.lauren-williams .rectangle-16,
+.lauren-williams .rectangle-17 {
     position: absolute;
-    top: 190px;
-    left: 1080px;
-    width: 260px;
-    z-index: 10;
-    padding: 15px;
-    background: #ffffff;
-    border: 1px solid #c98bca;
-    border-radius: 10px;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
-    font-family: Arial, sans-serif;
-}
-
-.suggestion-panel h3 {
-    margin-top: 0;
-    font-size: 17px;
-}
-
-.suggestion-panel p {
-    font-size: 13px;
-    line-height: 1.5;
-}
-
-.suggestion-panel button {
-    background: #c98bca;
-    border: none;
-    border-radius: 6px;
-    padding: 8px 10px;
-    margin: 4px 2px;
-    cursor: pointer;
-}
-
-/* Add Clothes popup */
-.add-clothes-modal[hidden],
-.suggestion-panel[hidden],
-.suggestion-panel button[hidden] {
-    display: none;
-}
-
-.add-clothes-modal {
-    position: fixed;
-    inset: 0;
-    z-index: 100;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background: rgba(0,0,0,0.45);
-}
-
-.add-clothes-content {
-    position: relative;
-    width: 350px;
-    max-width: 90%;
-    padding: 25px;
-    background: #ffffff;
-    border-radius: 12px;
-    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
-    font-family: Arial, sans-serif;
-}
-
-.add-clothes-content h2 {
-    font-size: 21px;
-    margin-top: 0;
-}
-
-.add-clothes-content label {
-    display: block;
-    margin-top: 13px;
-    margin-bottom: 5px;
-    font-size: 13px;
-    font-weight: bold;
-}
-
-.add-clothes-content input,
-.add-clothes-content select {
-    width: 100%;
-    padding: 9px;
-    box-sizing: border-box;
-    border: 1px solid #cccccc;
-    border-radius: 5px;
-}
-
-.add-clothes-content button {
-    margin-top: 15px;
-    padding: 10px 15px;
-    border: none;
-    border-radius: 6px;
-    background: #c98bca;
-    cursor: pointer;
-}
-
-.add-clothes-content .close-form {
-    position: absolute;
-    top: 5px;
-    right: 10px;
-    background: transparent;
-    font-size: 24px;
-    padding: 3px;
-}
-
-/* Additional clothing items */
-.extra-items {
-    position: absolute;
-    top: 1100px;
-    left: 121px;
-    width: 1198px;
-    display: grid;
-    grid-template-columns: repeat(5, 186px);
-    gap: 25px 66px;
-    z-index: 3;
-}
-
-.extra-clothing-card {
-    position: relative;
     width: 186px;
-    min-height: 203px;
-    background: #ffffff;
-    border: 1px solid #eadde3;
-    border-radius: 5px;
-    overflow: hidden;
+    height: 203px;
+    background-color: #ffffff;
+}
+
+.lauren-williams .rectangle-8 {
+    top: 607px;
+    left: 121px;
+}
+
+.lauren-williams .rectangle-9 {
+    top: 876px;
+    left: 121px;
+}
+
+.lauren-williams .rectangle-10 {
+    top: 607px;
+    left: 373px;
+}
+
+.lauren-williams .rectangle-11 {
+    top: 876px;
+    left: 373px;
+}
+
+.lauren-williams .rectangle-12 {
+    top: 607px;
+    left: 627px;
+}
+
+.lauren-williams .rectangle-13 {
+    top: 876px;
+    left: 627px;
+}
+
+.lauren-williams .rectangle-14 {
+    top: 607px;
+    left: 879px;
+}
+
+.lauren-williams .rectangle-15 {
+    top: 876px;
+    left: 879px;
+}
+
+.lauren-williams .rectangle-16 {
+    top: 607px;
+    left: 1133px;
+}
+
+.lauren-williams .rectangle-17 {
+    top: 876px;
+    left: 1133px;
+}
+
+.lauren-williams .rectangle-18 {
+    position: absolute;
+    top: 16px;
+    left: 13px;
+    width: 136px;
+    height: 63px;
+    background-color: #c98bca;
+    border-radius: 10px;
+}
+
+.lauren-williams .ellipse {
+    position: absolute;
+    top: 16px;
+    left: 1282px;
+    width: 100px;
+    height: 95px;
+    background-color: #d9d9d9;
+    border-radius: 50%;
+}
+
+.lauren-williams .images {
+    position: absolute;
+    top: 257px;
+    left: 1222px;
+    width: 188px;
+    height: 188px;
+    object-fit: cover;
+}
+
+.lauren-williams .california-closets {
+    position: absolute;
+    top: 98px;
+    left: 86px;
+    width: 1268px;
+    height: 386px;
+    object-fit: cover;
+}
+
+.lauren-williams .rectangle-19,
+.lauren-williams .rectangle-20,
+.lauren-williams .rectangle-21,
+.lauren-williams .rectangle-22,
+.lauren-williams .rectangle-23 {
+    position: absolute;
+    top: 79px;
+    height: 32px;
+    background-color: #c98bca;
+}
+
+.lauren-williams .rectangle-19 {
+    left: 343px;
+    width: 94px;
+}
+
+.lauren-williams .rectangle-20 {
+    left: 559px;
+    width: 94px;
+}
+
+.lauren-williams .rectangle-21 {
+    left: 801px;
+    width: 94px;
+}
+
+.lauren-williams .rectangle-22 {
+    left: 1024px;
+    width: 109px;
+}
+
+.lauren-williams .rectangle-23 {
+    left: 167px;
+    width: 94px;
+}
+
+.lauren-williams .text-wrapper,
+.lauren-williams .text-wrapper-2,
+.lauren-williams .text-wrapper-3,
+.lauren-williams .text-wrapper-4,
+.lauren-williams .text-wrapper-5 {
+    position: absolute;
+    font-family: "Homenaje-Regular", Helvetica, sans-serif;
+    color: #000000;
     text-align: center;
-    box-sizing: border-box;
+    line-height: normal;
 }
 
-.clothing-photo,
-.clothing-name,
-.clothing-date {
-    position: relative;
-    z-index: 2;
+.lauren-williams .text-wrapper {
+    top: 79px;
+    left: 189px;
+    width: 49px;
+    font-size: 25px;
 }
 
-.remove-clothing {
-    z-index: 3;
+.lauren-williams .text-wrapper-2 {
+    top: 84px;
+    left: 365px;
+    width: 49px;
+    font-size: 25px;
 }
 
-/* Buttons */
-.add-clothes-button:hover,
-.suggestion-panel button:hover,
-.add-clothes-content button:hover {
-    opacity: 0.85;
+.lauren-williams .text-wrapper-3 {
+    top: 79px;
+    left: 554px;
+    width: 104px;
+    font-size: 20px;
 }
 
+.lauren-williams .text-wrapper-4 {
+    top: 82px;
+    left: 823px;
+    width: 49px;
+    font-size: 25px;
+}
+
+.lauren-williams .text-wrapper-5 {
+    top: 82px;
+    left: 1054px;
+    width: 49px;
+    font-size: 25px;
+}
+
+.lauren-williams .images-2 {
+    position: absolute;
+    top: 10px;
+    left: 1282px;
+    width: 101px;
+    height: 101px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.lauren-williams .text-wrapper-6 {
+    position: absolute;
+    top: 29px;
+    left: 25px;
+    width: 112px;
+    font-family: "Homenaje-Regular", Helvetica, sans-serif;
+    color: #000000;
+    font-size: 32px;
+    text-align: center;
+    text-decoration: none;
+    white-space: nowrap;
+    z-index: 5;
+}
+
+.lauren-williams .profile-link {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 5;
+}
+
+.lauren-williams .generator-link {
+    position: absolute;
+    top: 25px;
+    left: 180px;
+    padding: 12px 18px;
+    background-color: #c98bca;
+    color: #000000;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    z-index: 5;
+}
+
+.lauren-williams a:hover {
+    opacity: 0.8;
+}
+
+/* Smaller screens */
+@media (max-width: 768px) {
+    .lauren-williams {
+        transform-origin: top left;
+        width: 1440px;
+        transform: scale(0.65);
+        margin-bottom: -350px;
+    }
 }
