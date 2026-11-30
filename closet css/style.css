@@ -1,403 +1,3 @@
-.lauren-williams {
-  position: relative;
-  width: 1440px;
-  height: 1024px;
-  background-color: #ffffff;
-  overflow: hidden;
-}
-
-.lauren-williams .rectangle {
-  position: absolute;
-  top: 446px;
-  left: 0;
-  width: 1440px;
-  height: 578px;
-  transform: rotate(0.02deg);
-  object-fit: cover;
-}
-
-.lauren-williams .rectangle-wrapper {
-  position: absolute;
-  top: 446px;
-  left: -35px;
-  width: 1475px;
-  height: 692px;
-  display: flex;
-}
-
-.lauren-williams .img {
-  flex: 1;
-  width: 1440.43px;
-  transform: rotate(0.02deg);
-}
-
-.lauren-williams .div {
-  position: absolute;
-  top: 95px;
-  left: 92px;
-  width: 1262px;
-  height: 385px;
-  background-color: #ffecf7;
-  border-radius: 10px;
-}
-
-.lauren-williams .rectangle-2 {
-  position: absolute;
-  top: 512px;
-  left: 65px;
-  width: 84px;
-  height: 34px;
-  background-color: #ffffff;
-}
-
-.lauren-williams .rectangle-3 {
-  position: absolute;
-  top: 512px;
-  left: 178px;
-  width: 81px;
-  height: 34px;
-  background-color: #ffffff;
-}
-
-.lauren-williams .rectangle-4 {
-  position: absolute;
-  top: 512px;
-  left: 288px;
-  width: 81px;
-  height: 34px;
-  background-color: #ffffff;
-}
-
-.lauren-williams .rectangle-5 {
-  position: absolute;
-  top: 529px;
-  left: 1182px;
-  width: 81px;
-  height: 34px;
-  background-color: #ffffff;
-}
-
-.lauren-williams .rectangle-6 {
-  position: absolute;
-  top: 529px;
-  left: 1292px;
-  width: 81px;
-  height: 34px;
-  background-color: #ffffff;
-}
-
-.lauren-williams .line {
-  position: absolute;
-  top: 65px;
-  left: 1410px;
-  width: 9px;
-  height: 927px;
-  transform: rotate(0.02deg);
-}
-
-.lauren-williams .rectangle-7 {
-  position: absolute;
-  top: 151px;
-  left: 1191px;
-  width: 116px;
-  height: 21px;
-  background-color: #ffffff;
-}
-
-.lauren-williams .polygon {
-  position: absolute;
-  top: 167px;
-  left: 1283px;
-  width: 16px;
-  height: 15px;
-  transform: rotate(0.02deg);
-}
-
-.lauren-williams .rectangle-8 {
-  position: absolute;
-  top: 607px;
-  left: 121px;
-  width: 186px;
-  height: 203px;
-  background-color: #ffffff;
-}
-
-.lauren-williams .rectangle-9 {
-  position: absolute;
-  top: 876px;
-  left: 121px;
-  width: 186px;
-  height: 203px;
-  background-color: #ffffff;
-}
-
-.lauren-williams .rectangle-10 {
-  position: absolute;
-  top: 607px;
-  left: 373px;
-  width: 186px;
-  height: 203px;
-  background-color: #ffffff;
-}
-
-.lauren-williams .rectangle-11 {
-  position: absolute;
-  top: 876px;
-  left: 373px;
-  width: 186px;
-  height: 203px;
-  background-color: #ffffff;
-}
-
-.lauren-williams .rectangle-12 {
-  position: absolute;
-  top: 607px;
-  left: 627px;
-  width: 186px;
-  height: 203px;
-  background-color: #ffffff;
-}
-
-.lauren-williams .rectangle-13 {
-  position: absolute;
-  top: 876px;
-  left: 627px;
-  width: 186px;
-  height: 203px;
-  background-color: #ffffff;
-}
-
-.lauren-williams .rectangle-14 {
-  position: absolute;
-  top: 607px;
-  left: 879px;
-  width: 186px;
-  height: 203px;
-  background-color: #ffffff;
-}
-
-.lauren-williams .rectangle-15 {
-  position: absolute;
-  top: 876px;
-  left: 879px;
-  width: 186px;
-  height: 203px;
-  background-color: #ffffff;
-}
-
-.lauren-williams .rectangle-16 {
-  position: absolute;
-  top: 607px;
-  left: 1133px;
-  width: 186px;
-  height: 203px;
-  background-color: #ffffff;
-}
-
-.lauren-williams .rectangle-17 {
-  position: absolute;
-  top: 876px;
-  left: 1133px;
-  width: 186px;
-  height: 203px;
-  background-color: #ffffff;
-}
-
-.lauren-williams .rectangle-18 {
-  position: absolute;
-  top: 16px;
-  left: 13px;
-  width: 136px;
-  height: 63px;
-  background-color: #c98bca;
-  border-radius: 10px;
-}
-
-.lauren-williams .ellipse {
-  position: absolute;
-  top: 16px;
-  left: 1282px;
-  width: 100px;
-  height: 95px;
-  background-color: #d9d9d9;
-  border-radius: 50px / 47.5px;
-}
-
-.lauren-williams .images {
-  top: 111px;
-  left: 1222px;
-  width: 188px;
-  height: 188px;
-  position: absolute;
-  transform: rotate(0.02deg);
-  aspect-ratio: 1;
-}
-
-.lauren-williams .california-closets {
-  position: absolute;
-  top: 95px;
-  left: 86px;
-  width: 1268px;
-  height: 386px;
-  transform: rotate(0.02deg);
-  object-fit: cover;
-}
-
-.lauren-williams .rectangle-19 {
-  position: absolute;
-  top: 79px;
-  left: 343px;
-  width: 94px;
-  height: 32px;
-  background-color: #c98bca;
-}
-
-.lauren-williams .rectangle-20 {
-  position: absolute;
-  top: 79px;
-  left: 559px;
-  width: 94px;
-  height: 32px;
-  background-color: #c98bca;
-}
-
-.lauren-williams .rectangle-21 {
-  position: absolute;
-  top: 79px;
-  left: 801px;
-  width: 94px;
-  height: 32px;
-  background-color: #c98bca;
-}
-
-.lauren-williams .rectangle-22 {
-  position: absolute;
-  top: 79px;
-  left: 1024px;
-  width: 109px;
-  height: 32px;
-  background-color: #c98bca;
-}
-
-.lauren-williams .rectangle-23 {
-  position: absolute;
-  top: 79px;
-  left: 167px;
-  width: 94px;
-  height: 32px;
-  background-color: #c98bca;
-}
-
-.lauren-williams .text-wrapper {
-  position: absolute;
-  top: 79px;
-  left: 189px;
-  width: 49px;
-  font-family: "Homenaje-Regular", Helvetica;
-  font-weight: 400;
-  color: #000000;
-  font-size: 25px;
-  text-align: center;
-  letter-spacing: 0;
-  line-height: normal;
-}
-
-.lauren-williams .text-wrapper-2 {
-  top: 84px;
-  left: 365px;
-  width: 49px;
-  position: absolute;
-  font-family: "Homenaje-Regular", Helvetica;
-  font-weight: 400;
-  color: #000000;
-  font-size: 25px;
-  text-align: center;
-  letter-spacing: 0;
-  line-height: normal;
-}
-
-.lauren-williams .text-wrapper-3 {
-  position: absolute;
-  top: 79px;
-  left: 554px;
-  width: 104px;
-  font-family: "Homenaje-Regular", Helvetica;
-  font-weight: 400;
-  color: #000000;
-  font-size: 20px;
-  text-align: center;
-  letter-spacing: 0;
-  line-height: normal;
-}
-
-.lauren-williams .text-wrapper-4 {
-  top: 82px;
-  left: 823px;
-  width: 49px;
-  position: absolute;
-  font-family: "Homenaje-Regular", Helvetica;
-  font-weight: 400;
-  color: #000000;
-  font-size: 25px;
-  text-align: center;
-  letter-spacing: 0;
-  line-height: normal;
-}
-
-.lauren-williams .text-wrapper-5 {
-  top: 82px;
-  left: 1054px;
-  width: 49px;
-  position: absolute;
-  font-family: "Homenaje-Regular", Helvetica;
-  font-weight: 400;
-  color: #000000;
-  font-size: 25px;
-  text-align: center;
-  letter-spacing: 0;
-  line-height: normal;
-}
-
-.lauren-williams .images-2 {
-  top: 10px;
-  left: 1282px;
-  width: 101px;
-  height: 101px;
-  object-fit: cover;
-  position: absolute;
-  transform: rotate(0.02deg);
-  aspect-ratio: 1;
-}
-
-.lauren-williams .text-wrapper-6 {
-  position: absolute;
-  top: 29px;
-  left: 25px;
-  width: 112px;
-  font-family: "Homenaje-Regular", Helvetica;
-  font-weight: 400;
-  color: #000000;
-  font-size: 32px;
-  text-align: center;
-  letter-spacing: 0;
-  line-height: normal;
-  white-space: nowrap;
-}
-
-.lauren-williams .text-wrapper-7 {
-  top: 1px;
-  left: 1538px;
-  width: 1440px;
-  transform: rotate(0.02deg);
-  position: absolute;
-  font-family: "Homenaje-Regular", Helvetica;
-  font-weight: 400;
-  color: #000000;
-  font-size: 25px;
-  text-align: center;
-  letter-spacing: 0;
-  line-height: normal;
-}
 
 * {
     box-sizing: border-box;
@@ -406,128 +6,358 @@
 body {
     margin: 0;
     font-family: Arial, sans-serif;
-    background-color: #e5cbe6;
+    background-color: #ffffff;
 }
 
-/* Top navigation */
-
-nav {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 8px 12px;
-    background-color: #f8f5f8;
-}
-
-.home-button,
-.generator-button {
-    display: inline-block;
-    background-color: #c493c9;
-    color: #222;
-    text-decoration: none;
-    padding: 10px 20px;
-    border-radius: 5px;
-    font-weight: bold;
-}
-
-.profile img {
-    width: 40px;
-    height: 40px;
-    border-radius: 50%;
-    object-fit: cover;
-}
-
-/* Closet background */
-
-.closet-section {
-    min-height: 100vh;
-    padding: 0 20px 30px;
-
-    background-color: #dfc4df;
-    background-image:
-        radial-gradient(
-            ellipse at center,
-            #a778a3 0%,
-            #a778a3 23%,
-            #57394f 27%,
-            #57394f 38%,
-            transparent 42%
-        );
-    background-size: 42px 36px;
-}
-
-/* Closet image */
-
-.closet-banner {
-    max-width: 1100px;
-    margin: 0 auto;
-}
-
-.closet-banner img {
-    display: block;
+.lauren-williams {
+    position: relative;
     width: 100%;
-    height: 180px;
+    max-width: 1440px;
+    height: 1024px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    overflow: hidden;
+}
+
+.lauren-williams .rectangle {
+    position: absolute;
+    top: 443px;
+    left: 0;
+    width: 100%;
+    height: 581px;
     object-fit: cover;
+}
+
+.lauren-williams .rectangle-wrapper {
+    position: absolute;
+    top: 445px;
+    left: -35px;
+    width: 1475px;
+    height: 692px;
+    display: flex;
+}
+
+.lauren-williams .img {
+    flex: 1;
+    width: 1440px;
+}
+
+.lauren-williams .div {
+    position: absolute;
+    top: 95px;
+    left: 6.4%;
+    width: 87.6%;
+    height: 385px;
+    background-color: #ffecf7;
+    border-radius: 10px;
+}
+
+.lauren-williams .rectangle-2,
+.lauren-williams .rectangle-3,
+.lauren-williams .rectangle-4,
+.lauren-williams .rectangle-5,
+.lauren-williams .rectangle-6 {
+    position: absolute;
+    background-color: #ffffff;
+    height: 34px;
+}
+
+.lauren-williams .rectangle-2 {
+    top: 512px;
+    left: 65px;
+    width: 84px;
+}
+
+.lauren-williams .rectangle-3 {
+    top: 512px;
+    left: 178px;
+    width: 81px;
+}
+
+.lauren-williams .rectangle-4 {
+    top: 512px;
+    left: 288px;
+    width: 81px;
+}
+
+.lauren-williams .rectangle-5 {
+    top: 529px;
+    left: 1182px;
+    width: 81px;
+}
+
+.lauren-williams .rectangle-6 {
+    top: 529px;
+    left: 1292px;
+    width: 81px;
+}
+
+.lauren-williams .line {
+    position: absolute;
+    top: 65px;
+    left: 1410px;
+    width: 9px;
+    height: 927px;
+}
+
+.lauren-williams .rectangle-7 {
+    position: absolute;
+    top: 151px;
+    left: 1191px;
+    width: 116px;
+    height: 21px;
+    background-color: #ffffff;
+}
+
+.lauren-williams .polygon {
+    position: absolute;
+    top: 167px;
+    left: 1283px;
+    width: 16px;
+    height: 15px;
+}
+
+.lauren-williams .rectangle-8,
+.lauren-williams .rectangle-9,
+.lauren-williams .rectangle-10,
+.lauren-williams .rectangle-11,
+.lauren-williams .rectangle-12,
+.lauren-williams .rectangle-13,
+.lauren-williams .rectangle-14,
+.lauren-williams .rectangle-15,
+.lauren-williams .rectangle-16,
+.lauren-williams .rectangle-17 {
+    position: absolute;
+    width: 186px;
+    height: 203px;
+    background-color: #ffffff;
+}
+
+.lauren-williams .rectangle-8 {
+    top: 607px;
+    left: 121px;
+}
+
+.lauren-williams .rectangle-9 {
+    top: 876px;
+    left: 121px;
+}
+
+.lauren-williams .rectangle-10 {
+    top: 607px;
+    left: 373px;
+}
+
+.lauren-williams .rectangle-11 {
+    top: 876px;
+    left: 373px;
+}
+
+.lauren-williams .rectangle-12 {
+    top: 607px;
+    left: 627px;
+}
+
+.lauren-williams .rectangle-13 {
+    top: 876px;
+    left: 627px;
+}
+
+.lauren-williams .rectangle-14 {
+    top: 607px;
+    left: 879px;
+}
+
+.lauren-williams .rectangle-15 {
+    top: 876px;
+    left: 879px;
+}
+
+.lauren-williams .rectangle-16 {
+    top: 607px;
+    left: 1133px;
+}
+
+.lauren-williams .rectangle-17 {
+    top: 876px;
+    left: 1133px;
+}
+
+.lauren-williams .rectangle-18 {
+    position: absolute;
+    top: 16px;
+    left: 13px;
+    width: 136px;
+    height: 63px;
+    background-color: #c98bca;
+    border-radius: 10px;
+}
+
+.lauren-williams .ellipse {
+    position: absolute;
+    top: 16px;
+    left: 1282px;
+    width: 100px;
+    height: 95px;
+    background-color: #d9d9d9;
+    border-radius: 50%;
+}
+
+.lauren-williams .images {
+    position: absolute;
+    top: 257px;
+    left: 1222px;
+    width: 188px;
+    height: 188px;
+    object-fit: cover;
+}
+
+.lauren-williams .california-closets {
+    position: absolute;
+    top: 98px;
+    left: 86px;
+    width: 1268px;
+    height: 386px;
+    object-fit: cover;
+}
+
+.lauren-williams .rectangle-19,
+.lauren-williams .rectangle-20,
+.lauren-williams .rectangle-21,
+.lauren-williams .rectangle-22,
+.lauren-williams .rectangle-23 {
+    position: absolute;
+    top: 79px;
+    height: 32px;
+    background-color: #c98bca;
+}
+
+.lauren-williams .rectangle-19 {
+    left: 343px;
+    width: 94px;
+}
+
+.lauren-williams .rectangle-20 {
+    left: 559px;
+    width: 94px;
+}
+
+.lauren-williams .rectangle-21 {
+    left: 801px;
+    width: 94px;
+}
+
+.lauren-williams .rectangle-22 {
+    left: 1024px;
+    width: 109px;
+}
+
+.lauren-williams .rectangle-23 {
+    left: 167px;
+    width: 94px;
+}
+
+.lauren-williams .text-wrapper,
+.lauren-williams .text-wrapper-2,
+.lauren-williams .text-wrapper-3,
+.lauren-williams .text-wrapper-4,
+.lauren-williams .text-wrapper-5 {
+    position: absolute;
+    font-family: "Homenaje-Regular", Helvetica, sans-serif;
+    color: #000000;
+    text-align: center;
+    line-height: normal;
+}
+
+.lauren-williams .text-wrapper {
+    top: 79px;
+    left: 189px;
+    width: 49px;
+    font-size: 25px;
+}
+
+.lauren-williams .text-wrapper-2 {
+    top: 84px;
+    left: 365px;
+    width: 49px;
+    font-size: 25px;
+}
+
+.lauren-williams .text-wrapper-3 {
+    top: 79px;
+    left: 554px;
+    width: 104px;
+    font-size: 20px;
+}
+
+.lauren-williams .text-wrapper-4 {
+    top: 82px;
+    left: 823px;
+    width: 49px;
+    font-size: 25px;
+}
+
+.lauren-williams .text-wrapper-5 {
+    top: 82px;
+    left: 1054px;
+    width: 49px;
+    font-size: 25px;
+}
+
+.lauren-williams .images-2 {
+    position: absolute;
+    top: 10px;
+    left: 1282px;
+    width: 101px;
+    height: 101px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.lauren-williams .text-wrapper-6 {
+    position: absolute;
+    top: 29px;
+    left: 25px;
+    width: 112px;
+    font-family: "Homenaje-Regular", Helvetica, sans-serif;
+    color: #000000;
+    font-size: 32px;
+    text-align: center;
+    text-decoration: none;
+    white-space: nowrap;
+    z-index: 5;
+}
+
+.lauren-williams .profile-link {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 5;
+}
+
+.lauren-williams .generator-link {
+    position: absolute;
+    top: 25px;
+    left: 180px;
+    padding: 12px 18px;
+    background-color: #c98bca;
+    color: #000000;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    z-index: 5;
+}
+
+.lauren-williams a:hover {
     opacity: 0.8;
 }
 
-/* Category buttons */
-
-.closet-categories {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 12px;
-    margin: 12px 0;
-}
-
-.closet-categories button {
-    background-color: #bd8dc5;
-    border: none;
-    padding: 7px 16px;
-    border-radius: 3px;
-    cursor: pointer;
-}
-
-/* Generator button */
-
-.closet-actions {
-    display: flex;
-    justify-content: flex-end;
-    margin: 15px 0;
-}
-
-.generator-button:hover,
-.home-button:hover,
-.closet-categories button:hover {
-    background-color: #a76db1;
-}
-
-/* Clothing grid */
-
-.clothing-grid {
-    display: grid;
-    grid-template-columns: repeat(5, 1fr);
-    gap: 20px;
-    max-width: 1100px;
-    margin: 20px auto;
-}
-
-.clothing-item {
-    background-color: white;
-    border-radius: 4px;
-    aspect-ratio: 1 / 1.1;
-    min-height: 100px;
-}
-
 /* Smaller screens */
-
-@media (max-width: 600px) {
-    .clothing-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .closet-banner img {
-        height: 140px;
+@media (max-width: 768px) {
+    .lauren-williams {
+        transform-origin: top left;
+        width: 1440px;
+        transform: scale(0.65);
+        margin-bottom: -350px;
     }
 }
