@@ -1,50 +1,171 @@
 
-    <!DOCTYPE html>
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-<meta name="viewport" content="width=device-width, initial-scale=1"/>
-<meta charset="utf-8" />
-<link rel="stylesheet" href="globals.css">
-<link rel="stylesheet" href="style.css">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Lauren Williams clothing collection">
+    <link rel="stylesheet" href="globals.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Lauren Williams - My Closet</title>
 </head>
+
 <body>
-<div class="lauren-williams" ><img class="rectangle" src="img/rectangle-1.png" />
-<div class="rectangle-wrapper" ><img class="img" src="img/rectangle-38.svg" /></div>
-<div class="div" ></div>
-<div class="rectangle-2" ></div>
-<div class="rectangle-3" ></div>
-<div class="rectangle-4" ></div>
-<div class="rectangle-5" ></div>
-<div class="rectangle-6" ></div>
-<img class="line" src="img/line-1.svg" />
-<div class="rectangle-7" ></div>
-<img class="polygon" src="img/polygon-1.svg" />
-<div class="rectangle-8" ></div>
-<div class="rectangle-9" ></div>
-<div class="rectangle-10" ></div>
-<div class="rectangle-11" ></div>
-<div class="rectangle-12" ></div>
-<div class="rectangle-13" ></div>
-<div class="rectangle-14" ></div>
-<div class="rectangle-15" ></div>
-<div class="rectangle-16" ></div>
-<div class="rectangle-17" ></div>
-<div class="rectangle-18" ></div>
-<div class="ellipse" ></div>
-<img class="images" src="img/images-1.png" />
-<img class="california-closets" src="img/california-closets-organization-hero-65b97d4791c6d-1.png" />
-<div class="rectangle-19" ></div>
-<div class="rectangle-20" ></div>
-<div class="rectangle-21" ></div>
-<div class="rectangle-22" ></div>
-<div class="rectangle-23" ></div>
-<div class="text-wrapper" >Shirts</div>
-<div class="text-wrapper-2" >Shirts</div>
-<div class="text-wrapper-3" >Pants/Skirts</div>
-<div class="text-wrapper-4" >Shirts</div>
-<div class="text-wrapper-5" >Shirts</div>
-<img class="images-2" src="img/images-2.png" />
-<div class="text-wrapper-6" >HOME</div>
-<div class="text-wrapper-7" >Shirts</div></div>
+<div class="lauren-williams">
+
+    <header aria-label="Site header">
+        <a class="rectangle-18" href="index.html"
+           aria-label="Go home"></a>
+        <a class="text-wrapper-6" href="index.html">HOME</a>
+
+        <nav aria-label="Clothing categories">
+            <a class="rectangle-23" href="#shirts"></a>
+            <a class="text-wrapper" href="#shirts">Shirts</a>
+
+            <a class="rectangle-19" href="#shirts"></a>
+            <a class="text-wrapper-2" href="#shirts">Shirts</a>
+
+            <a class="rectangle-20" href="#pants-skirts"></a>
+            <a class="text-wrapper-3" href="#pants-skirts">Pants/Skirts</a>
+
+            <a class="rectangle-21" href="#dresses"></a>
+            <a class="text-wrapper-4" href="#dresses">Dresses</a>
+
+            <a class="rectangle-22" href="#shoes"></a>
+            <a class="text-wrapper-5" href="#shoes">Shoes</a>
+        </nav>
+
+        <div class="ellipse" aria-hidden="true"></div>
+        <img class="images-2" src="img/images-2.png"
+             alt="User profile" width="101" height="101">
+    </header>
+
+    <main>
+        <section aria-label="Featured wardrobe">
+            <div class="div" aria-hidden="true"></div>
+
+            <img class="california-closets"
+                 src="img/california-closets-organization-hero-65b97d4791c6d-1.png"
+                 alt="Organized wardrobe with clothing and accessories"
+                 width="1268" height="386">
+
+            <div class="rectangle-wrapper" aria-hidden="true">
+                <img class="img" src="img/rectangle-38.svg" alt="">
+            </div>
+        </section>
+
+        <section aria-label="Clothing collection">
+
+            <div class="rectangle-2" aria-hidden="true"></div>
+            <div class="rectangle-3" aria-hidden="true"></div>
+            <div class="rectangle-4" aria-hidden="true"></div>
+            <div class="rectangle-5" aria-hidden="true"></div>
+            <div class="rectangle-6" aria-hidden="true"></div>
+
+            <!-- Original Figma clothing spaces -->
+            <div class="rectangle-8 closet-slot" id="shirts"
+                 data-category="Shirts"></div>
+
+            <div class="rectangle-9 closet-slot"
+                 data-category="Shirts"></div>
+
+            <div class="rectangle-10 closet-slot" id="pants-skirts"
+                 data-category="Pants/Skirts"></div>
+
+            <div class="rectangle-11 closet-slot"
+                 data-category="Shirts"></div>
+
+            <div class="rectangle-12 closet-slot" id="dresses"
+                 data-category="Dresses"></div>
+
+            <div class="rectangle-13 closet-slot"
+                 data-category="Pants/Skirts"></div>
+
+            <div class="rectangle-14 closet-slot"
+                 data-category="Dresses"></div>
+
+            <div class="rectangle-15 closet-slot"
+                 data-category="Shoes"></div>
+
+            <div class="rectangle-16 closet-slot" id="shoes"
+                 data-category="Shoes"></div>
+
+            <div class="rectangle-17 closet-slot"
+                 data-category="Shirts"></div>
+
+        </section>
+    </main>
+
+    <!-- Suggestion dropdown -->
+    <button class="rectangle-7 suggestion-trigger"
+            id="suggestButton" type="button">
+        Suggest Clothes
+    </button>
+
+    <button class="polygon-button" id="suggestArrow"
+            type="button" aria-label="Suggest clothes">
+        <img class="polygon" src="img/polygon-1.svg" alt="">
+    </button>
+
+    <div id="suggestionPanel" class="suggestion-panel" hidden>
+        <h3>Clothing Suggestion</h3>
+        <p id="suggestionText">
+            Click below to find something you haven't worn recently.
+        </p>
+        <button id="markWorn" type="button" hidden>
+            Mark as Worn
+        </button>
+        <button id="anotherSuggestion" type="button">
+            Suggest Another
+        </button>
+    </div>
+
+    <!-- Add clothes button -->
+    <button id="addClothesButton" class="add-clothes-button"
+            type="button">
+        + Add Clothes
+    </button>
+
+    <!-- Add clothes form -->
+    <div id="addClothesForm" class="add-clothes-modal" hidden>
+        <div class="add-clothes-content">
+            <button id="closeForm" class="close-form"
+                    type="button" aria-label="Close">×</button>
+
+            <h2>Add Clothes to Your Closet</h2>
+
+            <label for="clothingName">Clothing name</label>
+            <input id="clothingName" type="text"
+                   placeholder="Example: Blue sweater">
+
+            <label for="clothingCategory">Category</label>
+            <select id="clothingCategory">
+                <option value="Shirts">Shirts</option>
+                <option value="Pants/Skirts">Pants/Skirts</option>
+                <option value="Dresses">Dresses</option>
+                <option value="Shoes">Shoes</option>
+            </select>
+
+            <label for="clothingImage">Clothing picture</label>
+            <input id="clothingImage" type="file" accept="image/*">
+
+            <button id="saveClothing" type="button">
+                Save Clothing
+            </button>
+        </div>
+    </div>
+
+    <!-- Extra clothing items appear here when the original spaces fill -->
+    <section id="extraItems" class="extra-items"
+             aria-label="Additional clothing items"></section>
+
+    <img class="rectangle" src="img/rectangle-1.png" alt="">
+    <img class="line" src="img/line-1.svg" alt="">
+    <img class="images" src="img/images-1.png" alt="">
+
+</div>
+
+<script src="closet.js"></script>
 </body>
 </html>
+
