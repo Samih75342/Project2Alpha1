@@ -1,91 +1,233 @@
 
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>My Closet</title>
 
     <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        /* Closet features */
+        .closet-features {
+            max-width: 1100px;
+            margin: 30px auto;
+            padding: 25px;
+            font-family: Arial, sans-serif;
+            color: #333;
+        }
+
+        .closet-features button {
+            background: #d9b5c5;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 8px;
+            cursor: pointer;
+            margin: 5px;
+            font-size: 15px;
+        }
+
+        .closet-features button:hover {
+            background: #c99caf;
+        }
+
+        .closet-features input,
+        .closet-features select {
+            padding: 10px;
+            margin: 8px 0;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        #addClothesForm {
+            display: none;
+            background: #f8edf2;
+            padding: 20px;
+            border-radius: 12px;
+            margin-top: 15px;
+        }
+
+        #clothingItems {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .clothing-card {
+            background: #f8f3f5;
+            padding: 12px;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        .clothing-card img {
+            width: 100%;
+            height: 150px;
+            object-fit: contain;
+            border-radius: 8px;
+        }
+
+        .clothing-card button {
+            font-size: 12px;
+            padding: 8px;
+        }
+
+        #suggestionBox {
+            background: #f8edf2;
+            border-radius: 12px;
+            padding: 18px;
+            margin-top: 20px;
+        }
+
+        #suggestionResult {
+            font-weight: bold;
+            margin-top: 10px;
+        }
+    </style>
 </head>
 
 <body>
 
-    <div class="lauren-williams">
+<!-- ORIGINAL FIGMA CLOSET DESIGN -->
+<div class="lauren-williams">
 
-        <!-- Background -->
-        <img class="rectangle" src="img/rectangle-1.png" alt="Closet background">
+    <img class="rectangle" src="img/rectangle-1.png">
 
-        <div class="rectangle-wrapper">
-            <img class="img" src="img/rectangle-38.svg" alt="">
-        </div>
+    <div class="rectangle-wrapper">
+        <img class="img" src="img/rectangle-38.svg">
+    </div>
 
-        <div class="div"></div>
+    <div class="div"></div>
+    <div class="rectangle-2"></div>
+    <div class="rectangle-3"></div>
+    <div class="rectangle-4"></div>
+    <div class="rectangle-5"></div>
+    <div class="rectangle-6"></div>
 
-        <!-- Clothing category backgrounds -->
-        <div class="rectangle-2"></div>
-        <div class="rectangle-3"></div>
-        <div class="rectangle-4"></div>
-        <div class="rectangle-5"></div>
-        <div class="rectangle-6"></div>
+    <img class="line" src="img/line-1.svg">
 
-        <img class="line" src="img/line-1.svg" alt="">
-        <div class="rectangle-7"></div>
-        <img class="polygon" src="img/polygon-1.svg" alt="">
+    <div class="rectangle-7"></div>
 
-        <!-- Clothing item spaces -->
-        <div class="rectangle-8"></div>
-        <div class="rectangle-9"></div>
-        <div class="rectangle-10"></div>
-        <div class="rectangle-11"></div>
-        <div class="rectangle-12"></div>
-        <div class="rectangle-13"></div>
-        <div class="rectangle-14"></div>
-        <div class="rectangle-15"></div>
-        <div class="rectangle-16"></div>
-        <div class="rectangle-17"></div>
+    <img class="polygon" src="img/polygon-1.svg">
 
-        <!-- Home button -->
-        <div class="rectangle-18"></div>
+    <div class="rectangle-8"></div>
+    <div class="rectangle-9"></div>
+    <div class="rectangle-10"></div>
+    <div class="rectangle-11"></div>
+    <div class="rectangle-12"></div>
+    <div class="rectangle-13"></div>
+    <div class="rectangle-14"></div>
+    <div class="rectangle-15"></div>
+    <div class="rectangle-16"></div>
+    <div class="rectangle-17"></div>
+    <div class="rectangle-18"></div>
 
-        <a href="index.html" class="text-wrapper-6">
-            HOME
-        </a>
+    <div class="ellipse"></div>
 
-        <!-- Profile image -->
-        <div class="ellipse"></div>
+    <img class="images" src="img/images-1.png">
 
-        <a href="profile.html" class="profile-link">
-            <img class="images-2" src="img/images-2.png" alt="Profile">
-        </a>
+    <img class="california-closets"
+         src="img/california-closets-organization-hero-65b97d4791c6d-1.png">
 
-        <!-- Closet banner -->
-        <img class="images" src="img/images-1.png" alt="Closet image">
+    <div class="rectangle-19"></div>
+    <div class="rectangle-20"></div>
+    <div class="rectangle-21"></div>
+    <div class="rectangle-22"></div>
+    <div class="rectangle-23"></div>
 
-        <img class="california-closets"
-             src="img/california-closets-organization-hero-65b97d4791c6d-1.png"
-             alt="Organized closet">
+    <div class="text-wrapper">Shirts</div>
+    <div class="text-wrapper-2">Pants</div>
+    <div class="text-wrapper-3">Pants/Skirts</div>
+    <div class="text-wrapper-4">Dresses</div>
+    <div class="text-wrapper-5">Shoes</div>
 
-        <!-- Category buttons -->
-        <div class="rectangle-23"></div>
-        <div class="rectangle-19"></div>
-        <div class="rectangle-20"></div>
-        <div class="rectangle-21"></div>
-        <div class="rectangle-22"></div>
+    <img class="images-2" src="img/images-2.png">
 
-        <div class="text-wrapper">Shirts</div>
-        <div class="text-wrapper-2">Pants</div>
-        <div class="text-wrapper-3">Pants/Skirts</div>
-        <div class="text-wrapper-4">Dresses</div>
-        <div class="text-wrapper-5">Shoes</div>
+    <a href="index.html" class="text-wrapper-6">HOME</a>
 
-        <!-- Outfit Generator link -->
-        <a href="generator.html" class="generator-link">
-            OUTFIT GENERATOR
-        </a>
+</div>
+
+<!-- NEW CLOSET FEATURES -->
+<section class="closet-features">
+
+    <h1>My Closet</h1>
+
+    <h2>Add Your Clothes</h2>
+
+    <button id="addClothesButton">
+        + Add Clothes
+    </button>
+
+    <div id="addClothesForm">
+
+        <h3>Add a Clothing Item</h3>
+
+        <label for="clothingName">Clothing Name</label>
+        <input
+            type="text"
+            id="clothingName"
+            placeholder="Example: Blue sweater"
+        >
+
+        <label for="clothingCategory">Category</label>
+        <select id="clothingCategory">
+            <option value="Shirts">Shirts</option>
+            <option value="Pants/Skirts">Pants/Skirts</option>
+            <option value="Dresses">Dresses</option>
+            <option value="Shoes">Shoes</option>
+        </select>
+
+        <label for="clothingImage">Upload a Picture</label>
+        <input
+            type="file"
+            id="clothingImage"
+            accept="image/*"
+        >
+
+        <button id="saveClothing">Save Clothing</button>
+        <button id="cancelAdd">Cancel</button>
 
     </div>
+
+    <hr>
+
+    <h2>Suggest Something to Wear</h2>
+
+    <div id="suggestionBox">
+
+        <p>
+            Find something in your closet that you
+            haven't worn in a while!
+        </p>
+
+        <button id="suggestClothes">
+            Suggest Clothes
+        </button>
+
+        <div id="suggestionResult">
+            Your suggestion will appear here.
+        </div>
+
+        <button id="markWorn" style="display:none;">
+            Mark as Worn
+        </button>
+
+    </div>
+
+    <hr>
+
+    <h2>My Clothing Items</h2>
+
+    <div id="clothingItems"></div>
+
+</section>
+
+<script src="closet.js"></script>
 
 </body>
 </html>
