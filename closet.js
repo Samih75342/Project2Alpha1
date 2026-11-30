@@ -1,163 +1,197 @@
 
-// Load saved clothes from browser storage
-let clothes = JSON.parse(localStorage.getItem("myClothes")) || [];
+let clothes = JSON.parse(localStorage.getItem("closetClothes") || "[]");
+let currentSuggestion = null;
 
-let suggestedItem = null;
-
-// Save clothes
+// Save clothing to browser storage
 function saveClothes() {
-    localStorage.setItem("myClothes", JSON.stringify(clothes));
+    localStorage.setItem("closetClothes", JSON.stringify(clothes));
 }
 
-// Show or hide the add clothes form
+// Open and close the add clothes form
 document.getElementById("addClothesButton").addEventListener("click", function() {
-    document.getElementById("addClothesForm").style.display = "block";
+    document.getElementById("addClothesForm").hidden = false;
 });
 
-document.getElementById("cancelAdd").addEventListener("click", function() {
-    document.getElementById("addClothesForm").style.display = "none";
+document.getElementById("closeForm").addEventListener("click", function() {
+    document.getElementById("addClothesForm").hidden = true;
 });
 
-// Add a new clothing item
+// Add a clothing item
 document.getElementById("saveClothing").addEventListener("click", function() {
-
     const name = document.getElementById("clothingName").value.trim();
     const category = document.getElementById("clothingCategory").value;
-    const imageFile = document.getElementById("clothingImage").files[0];
+    const file = document.getElementById("clothingImage").files[0];
 
-    if (!name || !imageFile) {
-        alert("Please enter a clothing name and upload a picture.");
+    if (!name || !file) {
+        alert("Please enter a name and choose a picture.");
+        return;
+    }
+
+    if (!file.type.startsWith("image/")) {
+        alert("Please choose an image file.");
+        return;
+    }
+
+    if (file.size > 1024 * 1024) {
+        alert("Please choose an image smaller than 1 MB.");
         return;
     }
 
     const reader = new FileReader();
 
     reader.onload = function(event) {
-
-        const newClothing = {
-            id: Date.now(),
+        clothes.push({
+            id: Date.now().toString(),
             name: name,
             category: category,
             image: event.target.result,
             lastWorn: null
-        };
-
-        clothes.push(newClothing);
+        });
 
         saveClothes();
         displayClothes();
 
         document.getElementById("clothingName").value = "";
         document.getElementById("clothingImage").value = "";
-        document.getElementById("addClothesForm").style.display = "none";
+        document.getElementById("addClothesForm").hidden = true;
     };
 
-    reader.readAsDataURL(imageFile);
+    reader.readAsDataURL(file);
 });
 
-// Display all clothing items
+// Put clothing pictures into the original Figma rectangles
 function displayClothes() {
+    const slots = Array.from(document.querySelectorAll(".closet-slot"));
 
-    const container = document.getElementById("clothingItems");
-    container.innerHTML = "";
+    // Clear the original spaces before filling them again
+    slots.forEach(function(slot) {
+        slot.innerHTML = "";
+        slot.classList.remove("filled-slot");
+    });
 
-    if (clothes.length === 0) {
-        container.innerHTML = "<p>You haven't added any clothes yet!</p>";
-        return;
-    }
+    const extraItems = document.getElementById("extraItems");
+    extraItems.innerHTML = "";
 
+    // Fill matching original spaces first
     clothes.forEach(function(item) {
-
-        const card = document.createElement("div");
-        card.className = "clothing-card";
-
-        const image = document.createElement("img");
-        image.src = item.image;
-        image.alt = item.name;
-
-        const name = document.createElement("h3");
-        name.textContent = item.name;
-
-        const category = document.createElement("p");
-        category.textContent = item.category;
-
-        const worn = document.createElement("p");
-        worn.textContent = item.lastWorn
-            ? "Last worn: " + new Date(item.lastWorn).toLocaleDateString()
-            : "Not worn yet";
-
-        const remove = document.createElement("button");
-        remove.textContent = "Remove";
-        remove.addEventListener("click", function() {
-            clothes = clothes.filter(function(clothing) {
-                return clothing.id !== item.id;
-            });
-
-            saveClothes();
-            displayClothes();
+        const matchingSlot = slots.find(function(slot) {
+            return slot.dataset.category === item.category &&
+                   !slot.classList.contains("filled-slot");
         });
 
-        card.appendChild(image);
-        card.appendChild(name);
-        card.appendChild(category);
-        card.appendChild(worn);
-        card.appendChild(remove);
-
-        container.appendChild(card);
+        if (matchingSlot) {
+            matchingSlot.classList.add("filled-slot");
+            addClothingCard(matchingSlot, item, true);
+        } else {
+            const extraCard = document.createElement("div");
+            extraCard.className = "extra-clothing-card";
+            addClothingCard(extraCard, item, false);
+            extraItems.appendChild(extraCard);
+        }
     });
 }
 
-// Suggest an item that has not been worn recently
-document.getElementById("suggestClothes").addEventListener("click", function() {
+// Create a clothing card
+function addClothingCard(container, item, isOriginalSlot) {
+    const image = document.createElement("img");
+    image.src = item.image;
+    image.alt = item.name;
+    image.className = "clothing-photo";
 
-    const result = document.getElementById("suggestionResult");
+    const name = document.createElement("p");
+    name.textContent = item.name;
+    name.className = "clothing-name";
+
+    const worn = document.createElement("small");
+    worn.textContent = item.lastWorn
+        ? "Last worn: " + new Date(item.lastWorn).toLocaleDateString()
+        : "Not worn yet";
+    worn.className = "clothing-date";
+
+    const remove = document.createElement("button");
+    remove.textContent = "×";
+    remove.className = "remove-clothing";
+    remove.type = "button";
+    remove.setAttribute("aria-label", "Remove " + item.name);
+
+    remove.addEventListener("click", function(event) {
+        event.stopPropagation();
+        clothes = clothes.filter(function(clothing) {
+            return clothing.id !== item.id;
+        });
+        saveClothes();
+        displayClothes();
+    });
+
+    container.appendChild(image);
+    container.appendChild(name);
+    container.appendChild(worn);
+    container.appendChild(remove);
+
+    if (!isOriginalSlot) {
+        container.dataset.category = item.category;
+    }
+}
+
+// Suggest clothes that have not been worn recently
+function suggestClothes() {
+    const panel = document.getElementById("suggestionPanel");
+    const text = document.getElementById("suggestionText");
     const markButton = document.getElementById("markWorn");
 
+    panel.hidden = false;
+
     if (clothes.length === 0) {
-        result.textContent = "Add some clothes to your closet first!";
-        markButton.style.display = "none";
+        text.textContent = "Your closet is empty! Add some clothes first.";
+        markButton.hidden = true;
+        currentSuggestion = null;
         return;
     }
 
-    // Items never worn or worn the longest time ago come first
-    const sortedClothes = [...clothes].sort(function(a, b) {
-        if (!a.lastWorn) return -1;
-        if (!b.lastWorn) return 1;
-        return new Date(a.lastWorn) - new Date(b.lastWorn);
+    // Sort oldest worn date first. Never-worn items come first.
+    const sorted = [...clothes].sort(function(a, b) {
+        return (a.lastWorn || 0) - (b.lastWorn || 0);
     });
 
-    // Randomly choose from the three least recently worn items
-    const choices = sortedClothes.slice(0, Math.min(3, sortedClothes.length));
+    // Choose randomly from the three least recently worn items
+    const choices = sorted.slice(0, Math.min(3, sorted.length));
+    currentSuggestion = choices[Math.floor(Math.random() * choices.length)];
 
-    suggestedItem = choices[Math.floor(Math.random() * choices.length)];
+    text.textContent = "Try wearing: " + currentSuggestion.name +
+        " (" + currentSuggestion.category + ")";
 
-    result.textContent =
-        "We suggest: " + suggestedItem.name +
-        " (" + suggestedItem.category + ")";
+    markButton.hidden = false;
+}
 
-    markButton.style.display = "inline-block";
-});
+// Connect both the box and arrow to the suggestion feature
+document.getElementById("suggestButton").addEventListener("click", suggestClothes);
+document.getElementById("suggestArrow").addEventListener("click", suggestClothes);
+document.getElementById("anotherSuggestion").addEventListener("click", suggestClothes);
 
-// Mark suggested clothing as worn
+// Mark the suggested item as worn
 document.getElementById("markWorn").addEventListener("click", function() {
-
-    if (!suggestedItem) return;
+    if (!currentSuggestion) return;
 
     const item = clothes.find(function(clothing) {
-        return clothing.id === suggestedItem.id;
+        return clothing.id === currentSuggestion.id;
     });
 
     if (item) {
-        item.lastWorn = new Date().toISOString();
-
+        item.lastWorn = Date.now();
         saveClothes();
         displayClothes();
 
-        document.getElementById("suggestionResult").textContent =
-            suggestedItem.name + " marked as worn!";
+        document.getElementById("suggestionText").textContent =
+            item.name + " has been marked as worn!";
 
-        suggestedItem = null;
-        document.getElementById("markWorn").style.display = "none";
+        document.getElementById("markWorn").hidden = true;
+        currentSuggestion = null;
+    }
+});
+
+// Show saved clothing when the page opens
+displayClothes();
+
     }
 });
 
