@@ -360,4 +360,137 @@ body {
         transform: scale(0.65);
         margin-bottom: -350px;
     }
+    /* TOP NAVIGATION BUTTONS */
+.closet-nav button {
+    position: absolute;
+    top: 79px;
+    height: 38px;
+    background-color: #c98bca;
+    border: 2px solid #b779b8;
+    border-radius: 8px;
+    font-family: Georgia, serif;
+    font-size: 18px;
+    color: #000000;
+    cursor: pointer;
+    z-index: 20;
+}
+
+.nav-shirts {
+    left: 167px;
+    width: 94px;
+}
+
+.nav-pants {
+    left: 343px;
+    width: 94px;
+}
+
+.nav-skirts {
+    left: 559px;
+    width: 110px;
+}
+
+.nav-dresses {
+    left: 801px;
+    width: 94px;
+}
+
+.nav-shoes {
+    left: 1024px;
+    width: 109px;
+}
+
+.closet-nav button:hover {
+    background-color: #e5b9e5;
+    transform: translateY(-2px);
+}
+
+/* HOME BUTTON */
+.lauren-williams .text-wrapper-6 {
+    position: absolute;
+    top: 16px;
+    left: 13px;
+    width: 136px;
+    height: 63px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #c98bca;
+    border: 2px solid #b779b8;
+    border-radius: 10px;
+    font-family: Georgia, serif;
+    font-size: 18px;
+    color: #000000;
+    text-decoration: none;
+    z-index: 20;
+}
+
+/* TOP NAVIGATION BUTTONS */
+.closet-nav button {
+    position: absolute;
+    top: 79px;
+    height: 38px;
+    background-color: #c98bca;
+    border: 2px solid #b779b8;
+    border-radius: 8px;
+    font-family: Georgia, serif;
+    font-size: 18px;
+    color: #000000;
+    cursor: pointer;
+    z-index: 20;
+}
+
+.nav-shirts {
+    left: 167px;
+    width: 94px;
+}
+
+.nav-pants {
+    left: 343px;
+    width: 94px;
+}
+
+.nav-skirts {
+    left: 559px;
+    width: 110px;
+}
+
+.nav-dresses {
+    left: 801px;
+    width: 94px;
+}
+
+.nav-shoes {
+    left: 1024px;
+    width: 109px;
+}
+
+.closet-nav button:hover {
+    background-color: #e5b9e5;
+    transform: translateY(-2px);
+}
+
+/* HOME BUTTON */
+.lauren-williams .text-wrapper-6 {
+    position: absolute;
+    top: 16px;
+    left: 13px;
+    width: 136px;
+    height: 63px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #c98bca;
+    border: 2px solid #b779b8;
+    border-radius: 10px;
+    font-family: Georgia, serif;
+    font-size: 18px;
+    color: #000000;
+    text-decoration: none;
+    z-index: 20;
+}
+
+.lauren-williams .text-wrapper-6:hover {
+    background-color: #e5b9e5;
+
 }
