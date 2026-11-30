@@ -431,4 +431,267 @@ nav {
     border-radius: 50%;
     object-fit: cover;
 }
+
+/* ==================================
+   CLOSET FUNCTIONALITY
+================================== */
+
+/* Keep the original Figma layout */
+.lauren-williams {
+    min-height: 1250px;
+    height: auto;
+    overflow: visible;
+}
+
+/* Keep the original background behind the clothing */
+.lauren-williams .rectangle {
+    z-index: 0;
+}
+
+.lauren-williams .rectangle-wrapper {
+    z-index: 0;
+}
+
+.lauren-williams .closet-slot {
+    z-index: 2;
+    overflow: hidden;
+    box-sizing: border-box;
+    border: 1px solid #eadde3;
+    border-radius: 5px;
+    background: #ffffff;
+}
+
+/* Uploaded clothing pictures */
+.clothing-photo {
+    display: block;
+    width: 100%;
+    height: 145px;
+    object-fit: contain;
+    background: #ffffff;
+}
+
+/* Clothing name and last-worn date */
+.clothing-name {
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    font-weight: bold;
+    text-align: center;
+    margin: 3px 2px;
+    color: #333333;
+}
+
+.clothing-date {
+    display: block;
+    text-align: center;
+    font-size: 9px;
+    color: #777777;
+}
+
+/* Remove clothing button */
+.remove-clothing {
+    position: absolute;
+    top: 3px;
+    right: 3px;
+    border: none;
+    border-radius: 50%;
+    background: #e8c6d5;
+    cursor: pointer;
+    font-size: 15px;
+    width: 22px;
+    height: 22px;
+}
+
+/* Add Clothes button */
+.add-clothes-button {
+    position: absolute;
+    top: 550px;
+    left: 65px;
+    z-index: 5;
+    background: #c98bca;
+    color: #000000;
+    border: none;
+    border-radius: 7px;
+    padding: 10px 18px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+/* Suggestion box */
+.suggestion-trigger {
+    position: absolute;
+    top: 151px;
+    left: 1191px;
+    width: 116px;
+    height: 21px;
+    z-index: 5;
+    border: none;
+    background: #ffffff;
+    font-size: 11px;
+    cursor: pointer;
+    padding: 0;
+}
+
+.polygon-button {
+    position: absolute;
+    top: 167px;
+    left: 1289px;
+    width: 18px;
+    height: 18px;
+    z-index: 6;
+    border: none;
+    padding: 0;
+    background: transparent;
+    cursor: pointer;
+}
+
+.polygon-button .polygon {
+    position: static;
+    display: block;
+    width: 16px;
+    height: 15px;
+}
+
+.suggestion-panel {
+    position: absolute;
+    top: 190px;
+    left: 1080px;
+    width: 260px;
+    z-index: 10;
+    padding: 15px;
+    background: #ffffff;
+    border: 1px solid #c98bca;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    font-family: Arial, sans-serif;
+}
+
+.suggestion-panel h3 {
+    margin-top: 0;
+    font-size: 17px;
+}
+
+.suggestion-panel p {
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.suggestion-panel button {
+    background: #c98bca;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 10px;
+    margin: 4px 2px;
+    cursor: pointer;
+}
+
+/* Add Clothes popup */
+.add-clothes-modal[hidden],
+.suggestion-panel[hidden],
+.suggestion-panel button[hidden] {
+    display: none;
+}
+
+.add-clothes-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0,0,0,0.45);
+}
+
+.add-clothes-content {
+    position: relative;
+    width: 350px;
+    max-width: 90%;
+    padding: 25px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+    font-family: Arial, sans-serif;
+}
+
+.add-clothes-content h2 {
+    font-size: 21px;
+    margin-top: 0;
+}
+
+.add-clothes-content label {
+    display: block;
+    margin-top: 13px;
+    margin-bottom: 5px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.add-clothes-content input,
+.add-clothes-content select {
+    width: 100%;
+    padding: 9px;
+    box-sizing: border-box;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+}
+
+.add-clothes-content button {
+    margin-top: 15px;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 6px;
+    background: #c98bca;
+    cursor: pointer;
+}
+
+.add-clothes-content .close-form {
+    position: absolute;
+    top: 5px;
+    right: 10px;
+    background: transparent;
+    font-size: 24px;
+    padding: 3px;
+}
+
+/* Additional clothing items */
+.extra-items {
+    position: absolute;
+    top: 1100px;
+    left: 121px;
+    width: 1198px;
+    display: grid;
+    grid-template-columns: repeat(5, 186px);
+    gap: 25px 66px;
+    z-index: 3;
+}
+
+.extra-clothing-card {
+    position: relative;
+    width: 186px;
+    min-height: 203px;
+    background: #ffffff;
+    border: 1px solid #eadde3;
+    border-radius: 5px;
+    overflow: hidden;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.clothing-photo,
+.clothing-name,
+.clothing-date {
+    position: relative;
+    z-index: 2;
+}
+
+.remove-clothing {
+    z-index: 3;
+}
+
+/* Buttons */
+.add-clothes-button:hover,
+.suggestion-panel button:hover,
+.add-clothes-content button:hover {
+    opacity: 0.85;
+}
+
 }
