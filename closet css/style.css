@@ -1,5 +1,4 @@
 
-
 * {
     box-sizing: border-box;
 }
@@ -118,7 +117,7 @@ body {
     height: 15px;
 }
 
-/* Closet category boxes */
+/* CLOSET CATEGORY BOXES */
 .lauren-williams .rectangle-8,
 .lauren-williams .rectangle-9,
 .lauren-williams .rectangle-10,
@@ -188,7 +187,7 @@ body {
     left: 1133px;
 }
 
-/* Home button background */
+/* HOME BUTTON BACKGROUND */
 .lauren-williams .rectangle-18 {
     position: absolute;
     top: 16px;
@@ -227,7 +226,7 @@ body {
     object-fit: cover;
 }
 
-/* Navigation backgrounds */
+/* NAVIGATION BACKGROUNDS */
 .lauren-williams .rectangle-19,
 .lauren-williams .rectangle-20,
 .lauren-williams .rectangle-21,
@@ -264,7 +263,7 @@ body {
     width: 94px;
 }
 
-/* Navigation text */
+/* NAVIGATION TEXT */
 .lauren-williams .text-wrapper,
 .lauren-williams .text-wrapper-2,
 .lauren-williams .text-wrapper-3,
@@ -309,7 +308,7 @@ body {
     width: 49px;
 }
 
-/* Profile image */
+/* PROFILE IMAGE */
 .lauren-williams .images-2 {
     position: absolute;
     top: 10px;
@@ -320,7 +319,30 @@ body {
     border-radius: 50%;
 }
 
-/* Home button text */
+/* CLICKABLE PROFILE BUTTON */
+.lauren-williams .profile-button {
+    position: absolute;
+    top: 10px;
+    left: 1282px;
+    width: 101px;
+    height: 101px;
+    display: block;
+    border-radius: 50%;
+    overflow: hidden;
+    z-index: 9999;
+    cursor: pointer;
+}
+
+.lauren-williams .profile-button img {
+    position: static;
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+/* HOME BUTTON TEXT */
 .lauren-williams .text-wrapper-6 {
     position: absolute;
     top: 29px;
@@ -336,7 +358,7 @@ body {
     z-index: 5;
 }
 
-/* Profile and generator links */
+/* PROFILE AND GENERATOR LINKS */
 .lauren-williams .profile-link {
     position: absolute;
     top: 0;
@@ -361,7 +383,89 @@ body {
     opacity: 0.8;
 }
 
-/* Smaller screens */
+/* TOP NAVIGATION BUTTONS */
+.lauren-williams .closet-nav {
+    position: absolute;
+    inset: 0;
+    z-index: 50;
+    pointer-events: none;
+}
+
+.lauren-williams .closet-nav button {
+    position: absolute;
+    top: 79px;
+    height: 38px;
+    background-color: #c98bca;
+    border: 2px solid #b779b8;
+    border-radius: 8px;
+    font-family: Georgia, serif;
+    font-size: 18px;
+    color: #000000;
+    cursor: pointer;
+    pointer-events: auto;
+    z-index: 51;
+}
+
+.lauren-williams .nav-shirts {
+    left: 167px;
+    width: 94px;
+}
+
+.lauren-williams .nav-pants {
+    left: 343px;
+    width: 94px;
+}
+
+.lauren-williams .nav-skirts {
+    left: 559px;
+    width: 110px;
+}
+
+.lauren-williams .nav-dresses {
+    left: 801px;
+    width: 94px;
+}
+
+.lauren-williams .nav-shoes {
+    left: 1024px;
+    width: 109px;
+}
+
+.lauren-williams .closet-nav button:hover {
+    background-color: #e5b9e5;
+    transform: translateY(-2px);
+}
+
+.lauren-williams .closet-nav button.active {
+    background-color: #a967aa;
+    color: #ffffff;
+}
+
+/* HOME BUTTON */
+.lauren-williams a.text-wrapper-6 {
+    position: absolute;
+    top: 16px;
+    left: 13px;
+    width: 136px;
+    height: 63px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #c98bca;
+    border: 2px solid #b779b8;
+    border-radius: 10px;
+    font-family: Georgia, serif;
+    font-size: 18px;
+    color: #000000;
+    text-decoration: none;
+    z-index: 60;
+}
+
+.lauren-williams .text-wrapper-6:hover {
+    background-color: #e5b9e5;
+}
+
+/* SMALLER SCREENS */
 @media (max-width: 768px) {
     .lauren-williams {
         transform-origin: top left;
@@ -369,158 +473,5 @@ body {
         transform: scale(0.65);
         margin-bottom: -350px;
     }
-    /* TOP NAVIGATION BUTTONS */
-.closet-nav button {
-    position: absolute;
-    top: 79px;
-    height: 38px;
-    background-color: #c98bca;
-    border: 2px solid #b779b8;
-    border-radius: 8px;
-    font-family: Georgia, serif;
-    font-size: 18px;
-    color: #000000;
-    cursor: pointer;
-    z-index: 20;
 }
 
-.nav-shirts {
-    left: 167px;
-    width: 94px;
-}
-
-.nav-pants {
-    left: 343px;
-    width: 94px;
-}
-
-.nav-skirts {
-    left: 559px;
-    width: 110px;
-}
-
-.nav-dresses {
-    left: 801px;
-    width: 94px;
-}
-
-.nav-shoes {
-    left: 1024px;
-    width: 109px;
-}
-
-.closet-nav button:hover {
-    background-color: #e5b9e5;
-    transform: translateY(-2px);
-}
-
-/* HOME BUTTON */
-.lauren-williams .text-wrapper-6 {
-    position: absolute;
-    top: 16px;
-    left: 13px;
-    width: 136px;
-    height: 63px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background-color: #c98bca;
-    border: 2px solid #b779b8;
-    border-radius: 10px;
-    font-family: Georgia, serif;
-    font-size: 18px;
-    color: #000000;
-    text-decoration: none;
-    z-index: 20;
-}
-
-/* TOP NAVIGATION BUTTONS */
-.closet-nav button {
-    position: absolute;
-    top: 79px;
-    height: 38px;
-    background-color: #c98bca;
-    border: 2px solid #b779b8;
-    border-radius: 8px;
-    font-family: Georgia, serif;
-    font-size: 18px;
-    color: #000000;
-    cursor: pointer;
-    z-index: 20;
-}
-
-.nav-shirts {
-    left: 167px;
-    width: 94px;
-}
-
-.nav-pants {
-    left: 343px;
-    width: 94px;
-}
-
-.nav-skirts {
-    left: 559px;
-    width: 110px;
-}
-
-.nav-dresses {
-    left: 801px;
-    width: 94px;
-}
-
-.nav-shoes {
-    left: 1024px;
-    width: 109px;
-}
-
-.closet-nav button:hover {
-    background-color: #e5b9e5;
-    transform: translateY(-2px);
-}
-
-/* HOME BUTTON */
-.lauren-williams .text-wrapper-6 {
-    position: absolute;
-    top: 16px;
-    left: 13px;
-    width: 136px;
-    height: 63px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background-color: #c98bca;
-    border: 2px solid #b779b8;
-    border-radius: 10px;
-    font-family: Georgia, serif;
-    font-size: 18px;
-    color: #000000;
-    text-decoration: none;
-    z-index: 20;
-}
-    /* CLICKABLE PROFILE BUTTON */
-.lauren-williams .profile-button {
-    position: absolute;
-    top: 10px;
-    left: 1282px;
-    width: 101px;
-    height: 101px;
-    display: block;
-    border-radius: 50%;
-    z-index: 100;
-    cursor: pointer;
-}
-
-.lauren-williams .profile-button .images-2 {
-    position: static;
-    width: 100%;
-    height: 100%;
-    display: block;
-    object-fit: cover;
-    border-radius: 50%;
-}
-
-.lauren-williams .text-wrapper-6:hover {
-    background-color: #e5b9e5;
-
-}
