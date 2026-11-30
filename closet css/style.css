@@ -1,4 +1,5 @@
 
+
 * {
     box-sizing: border-box;
 }
@@ -117,6 +118,7 @@ body {
     height: 15px;
 }
 
+/* Closet category boxes */
 .lauren-williams .rectangle-8,
 .lauren-williams .rectangle-9,
 .lauren-williams .rectangle-10,
@@ -131,6 +133,9 @@ body {
     width: 186px;
     height: 203px;
     background-color: #ffffff;
+    border: 2px solid #c98bca;
+    border-radius: 12px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
 }
 
 .lauren-williams .rectangle-8 {
@@ -183,6 +188,7 @@ body {
     left: 1133px;
 }
 
+/* Home button background */
 .lauren-williams .rectangle-18 {
     position: absolute;
     top: 16px;
@@ -221,6 +227,7 @@ body {
     object-fit: cover;
 }
 
+/* Navigation backgrounds */
 .lauren-williams .rectangle-19,
 .lauren-williams .rectangle-20,
 .lauren-williams .rectangle-21,
@@ -257,13 +264,16 @@ body {
     width: 94px;
 }
 
+/* Navigation text */
 .lauren-williams .text-wrapper,
 .lauren-williams .text-wrapper-2,
 .lauren-williams .text-wrapper-3,
 .lauren-williams .text-wrapper-4,
 .lauren-williams .text-wrapper-5 {
     position: absolute;
-    font-family: "Homenaje-Regular", Helvetica, sans-serif;
+    font-family: Georgia, serif;
+    font-size: 18px;
+    font-weight: normal;
     color: #000000;
     text-align: center;
     line-height: normal;
@@ -273,37 +283,33 @@ body {
     top: 79px;
     left: 189px;
     width: 49px;
-    font-size: 25px;
 }
 
 .lauren-williams .text-wrapper-2 {
     top: 84px;
     left: 365px;
     width: 49px;
-    font-size: 25px;
 }
 
 .lauren-williams .text-wrapper-3 {
     top: 79px;
     left: 554px;
     width: 104px;
-    font-size: 20px;
 }
 
 .lauren-williams .text-wrapper-4 {
     top: 82px;
     left: 823px;
     width: 49px;
-    font-size: 25px;
 }
 
 .lauren-williams .text-wrapper-5 {
     top: 82px;
     left: 1054px;
     width: 49px;
-    font-size: 25px;
 }
 
+/* Profile image */
 .lauren-williams .images-2 {
     position: absolute;
     top: 10px;
@@ -314,20 +320,23 @@ body {
     border-radius: 50%;
 }
 
+/* Home button text */
 .lauren-williams .text-wrapper-6 {
     position: absolute;
     top: 29px;
     left: 25px;
     width: 112px;
-    font-family: "Homenaje-Regular", Helvetica, sans-serif;
+    font-family: Georgia, serif;
     color: #000000;
-    font-size: 32px;
+    font-size: 18px;
+    font-weight: normal;
     text-align: center;
     text-decoration: none;
     white-space: nowrap;
     z-index: 5;
 }
 
+/* Profile and generator links */
 .lauren-williams .profile-link {
     position: absolute;
     top: 0;
