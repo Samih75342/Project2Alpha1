@@ -398,3 +398,136 @@
   letter-spacing: 0;
   line-height: normal;
 }
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #e5cbe6;
+}
+
+/* Top navigation */
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 12px;
+    background-color: #f8f5f8;
+}
+
+.home-button,
+.generator-button {
+    display: inline-block;
+    background-color: #c493c9;
+    color: #222;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.profile img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* Closet background */
+
+.closet-section {
+    min-height: 100vh;
+    padding: 0 20px 30px;
+
+    background-color: #dfc4df;
+    background-image:
+        radial-gradient(
+            ellipse at center,
+            #a778a3 0%,
+            #a778a3 23%,
+            #57394f 27%,
+            #57394f 38%,
+            transparent 42%
+        );
+    background-size: 42px 36px;
+}
+
+/* Closet image */
+
+.closet-banner {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.closet-banner img {
+    display: block;
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    opacity: 0.8;
+}
+
+/* Category buttons */
+
+.closet-categories {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 12px 0;
+}
+
+.closet-categories button {
+    background-color: #bd8dc5;
+    border: none;
+    padding: 7px 16px;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+/* Generator button */
+
+.closet-actions {
+    display: flex;
+    justify-content: flex-end;
+    margin: 15px 0;
+}
+
+.generator-button:hover,
+.home-button:hover,
+.closet-categories button:hover {
+    background-color: #a76db1;
+}
+
+/* Clothing grid */
+
+.clothing-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+    max-width: 1100px;
+    margin: 20px auto;
+}
+
+.clothing-item {
+    background-color: white;
+    border-radius: 4px;
+    aspect-ratio: 1 / 1.1;
+    min-height: 100px;
+}
+
+/* Smaller screens */
+
+@media (max-width: 600px) {
+    .clothing-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .closet-banner img {
+        height: 140px;
+    }
+}
